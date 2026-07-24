@@ -1,0 +1,65 @@
+.resultado {
+  border-top: 1px solid #ddd;
+  background: #f8f9fa;
+}
+
+.resultado-erro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  background: #FDECEA;
+  color: #C0392B;
+  font-size: 13px;
+}
+
+.resultado-sucesso {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  background: #E8F5E9;
+}
+
+.resultado-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.resultado-info strong {
+  color: #27AE60;
+  font-size: 14px;
+}
+
+.resultado-info span {
+  color: #666;
+  font-size: 12px;
+}
+
+.resultado-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.resultado-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.resultado-btn.carregar {
+  background: #27AE60;
+  color: white;
+}
+
+.resultado-btn.carregar:hover {
+  background: #1E8449;
+}
+
+.resultado-btn.fechar {
+  background: #e0e0e0;
+  color: #333;
+}
