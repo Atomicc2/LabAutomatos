@@ -1,0 +1,94 @@
+.library {
+  width: 260px;
+  background: #fafafa;
+  border-left: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.library-header {
+  padding: 12px 16px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.library-header h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.library-modo-selecao {
+  font-size: 11px;
+  color: #F39C12;
+  font-weight: bold;
+}
+
+.library-salvar {
+  padding: 12px 16px;
+  border-bottom: 1px solid #ddd;
+}
+
+.library-input-group {
+  display: flex;
+  gap: 4px;
+}
+
+.library-input {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.library-input:focus {
+  outline: none;
+  border-color: #4A90D9;
+}
+
+.library-btn {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  background: white;
+}
+
+.library-btn.novo {
+  width: 100%;
+  background: #4A90D9;
+  color: white;
+  border-color: #357ABD;
+}
+
+.library-btn.novo:hover {
+  background: #357ABD;
+}
+
+.library-btn.salvar {
+  background: #27AE60;
+  color: white;
+  border-color: #1E8449;
+}
+
+.library-btn.cancelar {
+  background: #e0e0e0;
+}
+
+.library-lista {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px 16px;
+}
+
+.library-vazia {
+  color: #999;
+  font-size: 13px;
+  text-align: center;
+  margin: 20px 0;
+}

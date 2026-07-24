@@ -1,0 +1,84 @@
+.automa-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+  margin-bottom: 8px;
+  transition: all 0.15s;
+}
+
+.automa-card:hover {
+  border-color: #4A90D9;
+}
+
+.automa-card.selecionado {
+  border-color: #F39C12;
+  background: #FFF8E1;
+}
+
+.automa-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.automa-card-info strong {
+  color: #333;
+  font-size: 14px;
+}
+
+.automa-card-info span {
+  color: #888;
+  font-size: 12px;
+}
+
+.automa-card-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.automa-card-btn {
+  padding: 4px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.automa-card-btn.selecionar {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.automa-card-btn.selecionar:hover {
+  background: #f0f0f0;
+}
+
+.automa-card-btn.carregar {
+  background: #4A90D9;
+  color: white;
+  border-color: #357ABD;
+}
+
+.automa-card-btn.carregar:hover {
+  background: #357ABD;
+}
+
+.automa-card-btn.remover {
+  color: #e74c3c;
+  border-color: #e74c3c;
+}
+
+.automa-card-btn.remover:hover {
+  background: #e74c3c;
+  color: white;
+}
